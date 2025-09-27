@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB 721 Compliance - BLVD Residential</title>
+    <meta name="description" content="SB 721 balcony and deck inspection and repair services to ensure compliance with California safety regulations.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="blvd-logo.webp" alt="BLVD Residential" class="logo-image">
+                    </a>
+                </div>
+                <nav class="nav">
+                    <!-- Replaced individual service links with dropdown menu -->
+                    <div class="dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Services</a>
+                        <div class="dropdown-menu">
+                            <a href="construction.html" class="dropdown-item">Construction</a>
+                            <a href="adu-additions.html" class="dropdown-item">ADU & Home Additions</a>
+                            <a href="renovation.html" class="dropdown-item">Renovation</a>
+                            <a href="painting.html" class="dropdown-item">Painting</a>
+                            <a href="sb721-compliance.html" class="dropdown-item active">SB 721 Compliance</a>
+                        </div>
+                    </div>
+                    <a href="index.html#process" class="nav-link">Process</a>
+                    <a href="index.html#testimonials" class="nav-link">Reviews</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="btn btn-primary">Get Estimate</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">SB 721 Compliance Services</h1>
+                <p class="page-description">
+                    Ensure your property meets California's SB 721 requirements with professional balcony and deck inspections and repairs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SB 721 Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="content-main">
+                    <h2>California SB 721 Compliance</h2>
+                    <p>
+                        California Senate Bill 721 requires regular inspection of exterior elevated elements (balconies, decks, 
+                        walkways, and stairs) in multi-family residential buildings. BLVD Residential provides comprehensive 
+                        inspection and repair services to ensure your property meets all safety requirements.
+                    </p>
+
+                    <h3>What is SB 721?</h3>
+                    <p>
+                        SB 721 is a California law that mandates periodic inspection of exterior elevated elements and their 
+                        associated waterproofing systems in buildings with three or more multi-family dwelling units. The law 
+                        aims to prevent structural failures that could result in injury or death.
+                    </p>
+
+                    <h3>Our SB 721 Services</h3>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <h4>Professional Inspections</h4>
+                            <p>Certified inspections by qualified professionals to assess structural integrity and safety.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Detailed Reporting</h4>
+                            <p>Comprehensive reports documenting findings and recommendations for compliance.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Repair & Remediation</h4>
+                            <p>Expert repair services to address any issues identified during inspection.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Ongoing Maintenance</h4>
+                            <p>Preventive maintenance programs to ensure continued compliance and safety.</p>
+                        </div>
+                    </div>
+
+                    <h3>Inspection Requirements</h3>
+                    <ul class="requirement-list">
+                        <li>Buildings with 3+ multi-family units</li>
+                        <li>Exterior elevated elements 6+ feet above ground</li>
+                        <li>Balconies, decks, porches, walkways, and stairs</li>
+                        <li>Associated waterproofing systems</li>
+                        <li>Initial inspection by January 1, 2025</li>
+                        <li>Subsequent inspections every 6 years</li>
+                    </ul>
+
+                    <h3>Common Issues We Address</h3>
+                    <div class="issue-list">
+                        <div class="issue-item">
+                            <h4>Water Damage</h4>
+                            <p>Repair and prevention of water intrusion that can compromise structural integrity.</p>
+                        </div>
+                        <div class="issue-item">
+                            <h4>Structural Defects</h4>
+                            <p>Correction of structural issues including loose railings, damaged supports, and deteriorated connections.</p>
+                        </div>
+                        <div class="issue-item">
+                            <h4>Waterproofing Failures</h4>
+                            <p>Replacement and repair of failed waterproofing systems to prevent future damage.</p>
+                        </div>
+                    </div>
+
+                    <!-- Added contact form section for SB 721 compliance services -->
+                    <section class="contact-form-section">
+                        <h3>Schedule Your SB 721 Inspection</h3>
+                        <p>Don't wait until the deadline. Schedule your SB 721 compliance inspection today and ensure your property meets all safety requirements.</p>
+                        
+                        <form class="contact-form" id="sb721ContactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="service-type">Service Needed</label>
+                                    <select id="service-type" name="service-type">
+                                        <option value="">Select Service Type</option>
+                                        <option value="inspection">SB 721 Inspection</option>
+                                        <option value="repair">Repair & Remediation</option>
+                                        <option value="maintenance">Ongoing Maintenance</option>
+                                        <option value="consultation">Compliance Consultation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Property Details *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Please describe your property (number of units, building age, previous inspections, specific concerns, etc.) and your timeline for compliance..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                    </section>
+                </div>
+
+                <div class="content-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Schedule Inspection</h3>
+                        <p>Don't wait until the deadline. Schedule your SB 721 inspection today.</p>
+                        <button class="btn btn-primary btn-block" onclick="document.getElementById('sb721ContactForm').scrollIntoView({behavior: 'smooth'})">Book Inspection</button>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3>Important Deadlines</h3>
+                        <ul class="deadline-list">
+                            <li><strong>January 1, 2025:</strong> Initial inspection deadline</li>
+                            <li><strong>Every 6 years:</strong> Subsequent inspections</li>
+                            <li><strong>180 days:</strong> Time to complete emergency repairs</li>
+                        </ul>
+                        <button class="btn btn-secondary btn-block" onclick="document.getElementById('sb721ContactForm').scrollIntoView({behavior: 'smooth'})">Get Quote</button>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Compliance Benefits</h3>
+                        <ul class="benefit-list">
+                            <li>Tenant safety assurance</li>
+                            <li>Legal compliance</li>
+                            <li>Property value protection</li>
+                            <li>Insurance requirements</li>
+                            <li>Liability reduction</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="blvd-logo.webp" alt="BLVD Residential" class="logo-image">
+                    </div>
+                    <p class="footer-description">
+                        Northern California Construction Services specializing in construction services for Home Owners,
+                        Hospitality, Multi-Family, Residential, Industrial and Commercial Projects.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-list">
+                        <li><a href="construction.html">Construction</a></li>
+                        <li><a href="adu-additions.html">ADU & Home Additions</a></li>
+                        <li><a href="renovation.html">Renovation</a></li>
+                        <li><a href="painting.html">Painting</a></li>
+                        <li><a href="sb721-compliance.html">SB 721 Compliance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Markets</h3>
+                    <ul class="footer-list">
+                        <li>Residential & Multi-Family</li>
+                        <li>Commercial & Industrial</li>
+                        <li>Healthcare & Education</li>
+                        <li>Hospitality & Senior Living</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Northern California</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22,4 12,14.01 9,11.01"/>
+                            </svg>
+                            <span>Licensed & Insured</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BLVD Residential. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

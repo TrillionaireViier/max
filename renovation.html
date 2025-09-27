@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renovation Services - BLVD Residential</title>
+    <meta name="description" content="Complete home and commercial renovation services in Northern California. Kitchen, bathroom, and whole-house remodeling.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="blvd-logo.webp" alt="BLVD Residential" class="logo-image">
+                    </a>
+                </div>
+                <nav class="nav">
+                    <!-- Replaced individual service links with dropdown menu -->
+                    <div class="dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Services</a>
+                        <div class="dropdown-menu">
+                            <a href="construction.html" class="dropdown-item">Construction</a>
+                            <a href="adu-additions.html" class="dropdown-item">ADU & Home Additions</a>
+                            <a href="renovation.html" class="dropdown-item active">Renovation</a>
+                            <a href="painting.html" class="dropdown-item">Painting</a>
+                            <a href="sb721-compliance.html" class="dropdown-item">SB 721 Compliance</a>
+                        </div>
+                    </div>
+                    <a href="index.html#process" class="nav-link">Process</a>
+                    <a href="index.html#testimonials" class="nav-link">Reviews</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="btn btn-primary">Get Estimate</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Renovation Services</h1>
+                <p class="page-description">
+                    Transform your space with expert renovation services. From kitchens and bathrooms to complete home makeovers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Renovation Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="content-main">
+                    <h2>Complete Renovation Solutions</h2>
+                    <p>
+                        Whether you're updating a single room or renovating your entire property, BLVD Residential brings 
+                        decades of experience to every project. We specialize in transforming outdated spaces into modern, 
+                        functional environments that reflect your style and meet your needs.
+                    </p>
+
+                    <h3>Renovation Specialties</h3>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <h4>Kitchen Remodeling</h4>
+                            <p>Complete kitchen transformations with custom cabinetry, countertops, and modern appliances.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Bathroom Renovation</h4>
+                            <p>Luxury bathroom upgrades with tile work, fixtures, and spa-like amenities.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Whole House Remodels</h4>
+                            <p>Complete home transformations including layout changes and structural modifications.</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Commercial Renovation</h4>
+                            <p>Office and retail space updates to improve functionality and customer experience.</p>
+                        </div>
+                    </div>
+
+                    <h3>Our Renovation Process</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <h4>1. Design Consultation</h4>
+                            <p>We work with you to understand your vision and create detailed renovation plans.</p>
+                        </div>
+                        <div class="step">
+                            <h4>2. Material Selection</h4>
+                            <p>Choose from premium materials and finishes that fit your style and budget.</p>
+                        </div>
+                        <div class="step">
+                            <h4>3. Professional Installation</h4>
+                            <p>Our skilled craftsmen execute the renovation with attention to every detail.</p>
+                        </div>
+                        <div class="step">
+                            <h4>4. Final Walkthrough</h4>
+                            <p>We ensure every aspect meets our quality standards and your expectations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Added contact form section for renovation services -->
+                    <section class="contact-form-section">
+                        <h3>Get Your Renovation Quote</h3>
+                        <p>Ready to transform your space? Fill out the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <form class="contact-form" id="renovationContactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="renovation-type">Renovation Type</label>
+                                    <select id="renovation-type" name="renovation-type">
+                                        <option value="">Select Renovation Type</option>
+                                        <option value="kitchen-remodel">Kitchen Remodeling</option>
+                                        <option value="bathroom-renovation">Bathroom Renovation</option>
+                                        <option value="whole-house">Whole House Remodel</option>
+                                        <option value="commercial">Commercial Renovation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Project Details *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Please describe your renovation project, current space, desired changes, timeline, and budget range..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                    </section>
+                </div>
+
+                <div class="content-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Free Design Consultation</h3>
+                        <p>Get expert advice on your renovation project with a complimentary design consultation.</p>
+                        <button class="btn btn-primary btn-block">Schedule Consultation</button>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3>Popular Renovations</h3>
+                        <ul class="popular-list">
+                            <li>Kitchen Updates</li>
+                            <li>Master Bath Remodel</li>
+                            <li>Open Floor Plans</li>
+                            <li>Basement Finishing</li>
+                            <li>Outdoor Living Spaces</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="blvd-logo.webp" alt="BLVD Residential" class="logo-image">
+                    </div>
+                    <p class="footer-description">
+                        Northern California Construction Services specializing in construction services for Home Owners,
+                        Hospitality, Multi-Family, Residential, Industrial and Commercial Projects.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-list">
+                        <li><a href="construction.html">Construction</a></li>
+                        <li><a href="adu-additions.html">ADU & Home Additions</a></li>
+                        <li><a href="renovation.html">Renovation</a></li>
+                        <li><a href="painting.html">Painting</a></li>
+                        <li><a href="sb721-compliance.html">SB 721 Compliance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Markets</h3>
+                    <ul class="footer-list">
+                        <li>Residential & Multi-Family</li>
+                        <li>Commercial & Industrial</li>
+                        <li>Healthcare & Education</li>
+                        <li>Hospitality & Senior Living</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Northern California</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22,4 12,14.01 9,11.01"/>
+                            </svg>
+                            <span>Licensed & Insured</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BLVD Residential. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
